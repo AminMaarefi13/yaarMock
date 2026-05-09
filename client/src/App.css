@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "Vazir";
+  src:
+    url("/fonts/Vazir.woff2") format("woff2"),
+    url("/fonts/Vazir.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazir";
+  src:
+    url("/fonts/Vazir-Bold.woff2") format("woff2"),
+    url("/fonts/Vazir-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* body {
+  font-family: "Vazir", sans-serif;
+} */
+
+@keyframes smoothSlideRight {
+  0% {
+    /* شروع از کمی متمایل به چپ و حرکت به سمت راست */
+    transform: translateX(-15px);
+    /* شفافیت بالا برای جلوگیری از دیده شدن پس‌زمینه سفید */
+    opacity: 0.95;
+  }
+  100% {
+    /* قرارگیری در جایگاه اصلی */
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-page-transition {
+  animation: smoothSlideRight 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  will-change: transform, opacity;
+}
